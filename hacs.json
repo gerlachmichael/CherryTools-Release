@@ -1,0 +1,7 @@
+{
+  "name": "Cherry Tools",
+  "zip_release": true,
+  "filename": "cherry_tools.zip",
+  "homeassistant": "2026.11.0",
+  "render_readme": true
+}

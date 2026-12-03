@@ -1,0 +1,24 @@
+{
+  "domain": "cherry_tools",
+  "name": "Cherry Tools",
+  "codeowners": [
+    "@gerlachmichael"
+  ],
+  "config_flow": true,
+  "dependencies": [
+    "frontend",
+    "http",
+    "panel_custom",
+    "websocket_api"
+  ],
+  "documentation": "https://github.com/gerlachmichael/CherryTools-Release",
+  "integration_type": "service",
+  "iot_class": "local_push",
+  "requirements": [
+    "paho-mqtt>=1.6.1",
+    "pyserial-asyncio-fast>=0.11"
+  ],
+  "single_config_entry": true,
+  "version": "0.35.0",
+  "issue_tracker": "https://github.com/gerlachmichael/CherryTools-Release/issues"
+}
